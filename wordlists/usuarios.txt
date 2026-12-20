@@ -1,0 +1,16 @@
+msfadmin
+admin
+administrator
+user
+root
+service
+postgres
+klog
+sys
+ftp
+guest
+mysql
+tomcat
+daemon
+games
+nobody

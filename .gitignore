@@ -1,0 +1,8 @@
+# Logs e saídas geradas localmente
+images/*.log
+images/*.txt
+laboratorio.log
+*.log
+
+# mantém a estrutura das pastas vazias
+!images/README.md
